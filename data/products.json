@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Glow Vitamin C Serum",
+    "price": 2499,
+    "image": "assets/images/products/serum.jpg",
+    "description": "Brightens skin, reduces dark spots, and boosts collagen."
+  },
+  {
+    "id": 2,
+    "name": "Hydrating Face Cream",
+    "price": 1999,
+    "image": "assets/images/products/cream.jpg",
+    "description": "Deep hydration with long-lasting moisture and glow."
+  },
+  {
+    "id": 3,
+    "name": "Gentle Face Wash",
+    "price": 1299,
+    "image": "assets/images/products/facewash.jpg",
+    "description": "Cleanses skin gently without removing natural oils."
+  }
+]
